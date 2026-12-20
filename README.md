@@ -52,6 +52,12 @@ I care most about software where accuracy actually matters: RBAC boundaries, wei
 
 ---
 
+### 🌍 Open to Work
+
+Looking for **remote full-stack or frontend roles** across Europe and the Middle East—feel free to say hi!
+
+---
+
 ### 📬 Reach me
 
 <p>
@@ -59,9 +65,3 @@ I care most about software where accuracy actually matters: RBAC boundaries, wei
   <a href="https://www.linkedin.com/in/asser-elshafey-759967252"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:elshafeyasser@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
-
----
-
-### 🌍 Open to Work
-
-Looking for **remote full-stack or frontend roles** across Europe and the Middle East—feel free to say hi!
